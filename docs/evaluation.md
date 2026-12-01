@@ -1,6 +1,6 @@
 # Evaluation
 
-Measured on 26 November 2026 on a MacBook Pro with Apple M1 Pro and 16 GiB RAM, macOS 26.3, Node 24.13.0 and Ollama 0.15.4. All runs used `qwen3:4b` Q4_K_M with model digest starting `359d7dd4bcda`. The same 12 labeled synthetic conversations produced 16 timed turns per run.
+Measured on a MacBook Pro with Apple M1 Pro and 16 GiB RAM, macOS 26.3, Node 24.13.0 and Ollama 0.15.4. All runs used `qwen3:4b` Q4_K_M with model digest starting `359d7dd4bcda`. The same 12 labeled synthetic conversations produced 16 timed turns per run.
 
 | Prompt and runtime path | Repair extraction | All field checks | Correct next action | Warm median / p95 | Invalid tool responses |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -35,7 +35,7 @@ Salesforce REST integration tests use an in-process test double for the response
 
 ## Live Salesforce read-back
 
-On 26 November 2026, the full metadata package deployed to a fresh Trailhead Developer Edition Playground with Salesforce CLI 2.159.7. The app downloaded two actual Work Orders for synthetic machines. The technician selected `DEMO-KM-17042`, saved the unsigned draft offline, and attached and attested the synthetic PDF before approving the package for `WO-00000001`.
+The full metadata package deployed to a fresh Trailhead Developer Edition Playground with Salesforce CLI 2.159.7. The app downloaded two actual Work Orders for synthetic machines. The technician selected `DEMO-KM-17042`, saved the unsigned draft offline, and attached and attested the synthetic PDF before approving the package for `WO-00000001`.
 
 | Read-back | Device attempt | Closeout records | Linked files |
 | --- | ---: | ---: | ---: |
